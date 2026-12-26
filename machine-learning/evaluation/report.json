@@ -1,0 +1,406 @@
+{
+  "model_name": "random_forest",
+  "model_version": "0.1.0-synthetic",
+  "model_path": "/Users/karan/Github/PaperPhysics/machine-learning/models/diagram_classifier.joblib",
+  "trained_at": "2026-12-26T06:04:12+00:00",
+  "is_synthetic_trained": true,
+  "feature_dim": 887,
+  "feature_extract_seconds": 1.1132,
+  "split_seed": 42,
+  "disclaimer": "Evaluated on synthetic drawings only; these metrics do not establish real-world hand-drawn recognition accuracy.",
+  "dataset_summary": {
+    "total_samples": 800,
+    "total_groups": 200,
+    "classes": [
+      "simple_pendulum",
+      "double_pendulum",
+      "spring_mass",
+      "inclined_plane",
+      "projectile",
+      "pulley",
+      "collision",
+      "negative"
+    ],
+    "splits": {
+      "train": {
+        "samples": 480,
+        "groups": 120,
+        "per_class_samples": {
+          "simple_pendulum": 60,
+          "double_pendulum": 60,
+          "spring_mass": 60,
+          "inclined_plane": 60,
+          "projectile": 60,
+          "pulley": 60,
+          "collision": 60,
+          "negative": 60
+        }
+      },
+      "val": {
+        "samples": 160,
+        "groups": 40,
+        "per_class_samples": {
+          "simple_pendulum": 20,
+          "double_pendulum": 20,
+          "spring_mass": 20,
+          "inclined_plane": 20,
+          "projectile": 20,
+          "pulley": 20,
+          "collision": 20,
+          "negative": 20
+        }
+      },
+      "test": {
+        "samples": 160,
+        "groups": 40,
+        "per_class_samples": {
+          "simple_pendulum": 20,
+          "double_pendulum": 20,
+          "spring_mass": 20,
+          "inclined_plane": 20,
+          "projectile": 20,
+          "pulley": 20,
+          "collision": 20,
+          "negative": 20
+        }
+      }
+    },
+    "leakage_check": {
+      "group_key": "group_id",
+      "train_val_overlap": 0,
+      "train_test_overlap": 0,
+      "val_test_overlap": 0
+    }
+  },
+  "candidates": [
+    {
+      "name": "logistic_regression",
+      "val_accuracy": 0.8313,
+      "val_macro_f1": 0.8305,
+      "val_weighted_f1": 0.8305,
+      "fit_seconds": 0.0087
+    },
+    {
+      "name": "random_forest",
+      "val_accuracy": 0.8688,
+      "val_macro_f1": 0.8702,
+      "val_weighted_f1": 0.8702,
+      "fit_seconds": 0.1131
+    },
+    {
+      "name": "mlp",
+      "val_accuracy": 0.7937,
+      "val_macro_f1": 0.795,
+      "val_weighted_f1": 0.795,
+      "fit_seconds": 0.0448
+    }
+  ],
+  "val_metrics": {
+    "sample_count": 160,
+    "accuracy": 0.8688,
+    "macro_precision": 0.8791,
+    "macro_recall": 0.8687,
+    "macro_f1": 0.8702,
+    "weighted_precision": 0.8791,
+    "weighted_recall": 0.8688,
+    "weighted_f1": 0.8702,
+    "per_class": {
+      "simple_pendulum": {
+        "precision": 0.65,
+        "recall": 0.65,
+        "f1": 0.65,
+        "support": 20
+      },
+      "double_pendulum": {
+        "precision": 0.6087,
+        "recall": 0.7,
+        "f1": 0.6512,
+        "support": 20
+      },
+      "spring_mass": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571,
+        "support": 20
+      },
+      "inclined_plane": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20
+      },
+      "projectile": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "support": 20
+      },
+      "pulley": {
+        "precision": 0.8696,
+        "recall": 1.0,
+        "f1": 0.9302,
+        "support": 20
+      },
+      "collision": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20
+      },
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9474,
+        "support": 20
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "simple_pendulum",
+        "double_pendulum",
+        "spring_mass",
+        "inclined_plane",
+        "projectile",
+        "pulley",
+        "collision",
+        "negative"
+      ],
+      "matrix": [
+        [
+          13,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          15,
+          0,
+          0,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      ]
+    }
+  },
+  "test_metrics": {
+    "sample_count": 160,
+    "accuracy": 0.8875,
+    "macro_precision": 0.9015,
+    "macro_recall": 0.8875,
+    "macro_f1": 0.8827,
+    "weighted_precision": 0.9015,
+    "weighted_recall": 0.8875,
+    "weighted_f1": 0.8827,
+    "per_class": {
+      "simple_pendulum": {
+        "precision": 0.72,
+        "recall": 0.9,
+        "f1": 0.8,
+        "support": 20
+      },
+      "double_pendulum": {
+        "precision": 0.8824,
+        "recall": 0.75,
+        "f1": 0.8108,
+        "support": 20
+      },
+      "spring_mass": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "support": 20
+      },
+      "inclined_plane": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889,
+        "support": 20
+      },
+      "projectile": {
+        "precision": 0.9048,
+        "recall": 0.95,
+        "f1": 0.9268,
+        "support": 20
+      },
+      "pulley": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20
+      },
+      "collision": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1": 0.9756,
+        "support": 20
+      },
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.55,
+        "f1": 0.7097,
+        "support": 20
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "simple_pendulum",
+        "double_pendulum",
+        "spring_mass",
+        "inclined_plane",
+        "projectile",
+        "pulley",
+        "collision",
+        "negative"
+      ],
+      "matrix": [
+        [
+          18,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          15,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          2,
+          1,
+          0,
+          11
+        ]
+      ]
+    }
+  }
+}

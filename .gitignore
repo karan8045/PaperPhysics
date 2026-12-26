@@ -1,0 +1,46 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local DB & runtime data
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+.turbo/
+npm-debug.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env*.local
+
+# ML generated raw datasets & large binaries
+machine-learning/datasets/images/
+machine-learning/datasets/raw/
+machine-learning/models/*.joblib
+machine-learning/models/*.pkl
+
+# macOS / Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp & logs
+*.log
+tmp/

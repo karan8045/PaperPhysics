@@ -1,0 +1,12 @@
+# Ignore generated raw synthetic images and local dataset builds
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.npz
+*.npy
+generated/
+images/
+manifest.json
+manifest.csv

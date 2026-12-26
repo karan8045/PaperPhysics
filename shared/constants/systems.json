@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "gravity_presets": {
+    "earth": { "label": "Earth", "value": 9.81, "unit": "m/s²" },
+    "moon": { "label": "Moon", "value": 1.62, "unit": "m/s²" },
+    "mars": { "label": "Mars", "value": 3.72, "unit": "m/s²" },
+    "jupiter": { "label": "Jupiter", "value": 24.79, "unit": "m/s²" },
+    "zero": { "label": "Zero-G", "value": 0.0, "unit": "m/s²" }
+  },
+  "solvers": [
+    { "id": "explicit_euler", "name": "Explicit Euler", "order": 1, "symplectic": false, "adaptive": false, "note": "Educational comparison only — exhibits energy growth for oscillators." },
+    { "id": "semi_implicit_euler", "name": "Semi-Implicit Euler", "order": 1, "symplectic": true, "adaptive": false, "note": "Symplectic first-order integrator with bounded oscillatory energy error." },
+    { "id": "rk4", "name": "Runge-Kutta 4 (RK4)", "order": 4, "symplectic": false, "adaptive": false, "note": "High accuracy fixed-step solver; default for general systems." },
+    { "id": "velocity_verlet", "name": "Velocity Verlet", "order": 2, "symplectic": true, "adaptive": false, "note": "Time-reversible symplectic solver ideal for conservative systems & orbits." },
+    { "id": "adaptive_rk45", "name": "Adaptive RK45 (Dormand-Prince)", "order": 5, "symplectic": false, "adaptive": true, "note": "SciPy adaptive-step solver with automatic local error control." }
+  ]
+}
